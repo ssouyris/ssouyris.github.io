@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -169,9 +169,15 @@ ul.task-list li input[type="checkbox"] {
 
   <!-- THE SECTION INDEX. Ten sections and four screens; before this the
        only way to reach Grants was to scroll past six other sections.
-       The `id` on each <section> is what these point at, so adding a
-       section means adding both, and site.css gives `section.sec[id]` a
-       scroll-margin so the sticky bar does not cover the heading.
+       The `id` on each <section> is what these point at, and site.css
+       gives `section.sec[id]` a scroll-margin so the sticky bar does not
+       cover the heading.
+
+       THE INDEX LISTS FIVE OF THE TEN SECTIONS [Sebastián, 9 December
+       2026]: About, Honors, Grants, Media and Contact, plus the
+       Publications page. Education, Academic, Industry, Service and
+       Affiliations have no chip. Their sections keep their `id`, so a
+       link from elsewhere still lands on them.
 
        `lead` drops the hairline `.jumps` draws above itself, which
        separated the index from a page head that no longer exists.
@@ -182,19 +188,14 @@ ul.task-list li input[type="checkbox"] {
        it opens a window. "Publications" goes to
        publications.html, which left the nav bar in September 2026: this
        page lists grants, awards and press and names no paper, which
-       makes it the likeliest place to want the full list. It sits where
-       a publications section would, between Industry and Affiliations. -->
+       makes it the likeliest place to want the full list. It sits
+       second, after About. -->
   <nav class="jumps lead" aria-label="Sections and related links">
     <div class="chips">
       <a href="#about">About</a>
-      <a href="#education">Education</a>
-      <a href="#academic">Academic</a>
-      <a href="#industry">Industry</a>
       <a href="publications.html">Publications</a>
-      <a href="#affiliations">Affiliations</a>
       <a href="#honors">Honors</a>
       <a href="#grants">Grants</a>
-      <a href="#service">Service</a>
       <a href="#media">Media</a>
       <a href="#contact">Contact</a>
       <a href="https://rpi.box.com/s/ws2qehr54d5icou5kx9tjodp3u2fgahl" target="_blank" rel="noopener" aria-label="Download PDF of the curriculum vitae">Download PDF</a>
@@ -205,16 +206,17 @@ ul.task-list li input[type="checkbox"] {
     <h2>About</h2>
     <p class="lede">Sebastián Souyris is an Assistant Professor of
     Supply Chain and Analytics at the RPI Lally School of Management. His
-    research addresses challenges and the means of achieving
-    environmental and human sustainability, combining data-driven
-    optimization, machine learning, and artificial intelligence. He has
-    developed impactful analytic solutions for sustainability, energy,
-    healthcare, logistics, media, and sports. His work has been published
-    in <em>Operations Research</em>, <em>Production and Operations
-    Management</em>, the <em>European Journal of Operations Research</em>,
-    and the <em>INFORMS Journal on Applied Analytics</em>, among other
-    outlets. In addition, he is an INFORMS Franz Edelman Laureate, a
-    finalist of the EURO Excellence in Practice Award, and the INFORMS
+    research combines data-driven optimization, machine learning, and
+    artificial intelligence to derive managerial insights and build
+    decision tools that strengthen the reliability, resilience, and
+    competitiveness of energy systems, supply chains, and healthcare
+    operations. He has delivered analytic solutions for energy,
+    healthcare, logistics, media, and sports organizations, and his work
+    has been published in <em>Operations Research</em>, <em>Production and
+    Operations Management</em>, the <em>European Journal of Operational
+    Research</em>, and the <em>INFORMS Journal on Applied Analytics</em>,
+    among other outlets. He is an INFORMS Franz Edelman Laureate, a
+    finalist for the EURO Excellence in Practice Award and the INFORMS
     Innovative Applications in Analytics Award, and a prizewinner of the
     INFORMS Revenue Management and Pricing Practice Award.</p>
     <p class="lede">Professor Souyris earned his Ph.D. in information,
@@ -225,7 +227,7 @@ ul.task-list li input[type="checkbox"] {
     an M.Phil. in operations management from New York University and a
     bachelor's (industrial engineering) and master's (operations
     management) degrees from the University of Chile.</p>
-    <p><strong>Research interests.</strong> Sustainability, supply chain
+    <p><strong>Research interests.</strong> Supply chain
     management, media analytics, data-driven optimization, machine
     learning, artificial intelligence.</p>
   </section>
@@ -331,31 +333,6 @@ Optimization Scientist, 2009 to 2010</span></td>
 <td class="yr">2003</td>
 <td><strong>Xerox</strong>, Santiago<br>
 <span style="color:var(--muted)">Simulation Engineer Intern</span></td>
-</tr>
-</tbody>
-</table>
-
-  </section>
-
-  <section class="sec" id="affiliations">
-    <h2>Affiliations</h2>
-    
-<table class="rows caption-top">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<tbody>
-<tr class="odd">
-<td class="out">Research centres</td>
-<td><a href="https://cepmresearch.org/" target="_blank" rel="noopener">CEPM, Center for Engineering and Precision Medicine</a>, RPI and the Icahn School of Medicine at Mount Sinai<br>
-<a href="https://www.stevens.edu/craft" target="_blank" rel="noopener">CRAFT, Center for Research toward Advancing Financial Technologies</a>, Stevens and RPI<br>
-<a href="https://heartanalytics.github.io/" target="_blank" rel="noopener">Healthcare Analytics Group</a>, University of Illinois Urbana-Champaign</td>
-</tr>
-<tr class="even">
-<td class="out">Societies</td>
-<td><a href="https://www.informs.org/" target="_blank" rel="noopener">Institute for Operations Research and the Management Sciences (INFORMS)</a><br>
-<a href="https://www.poms.org/" target="_blank" rel="noopener">Production and Operations Management Society (POMS)</a></td>
 </tr>
 </tbody>
 </table>
@@ -480,13 +457,35 @@ Optimization Scientist, 2009 to 2010</span></td>
 <td>POMS 2023 and 2022; INFORMS 2021 and 2019</td>
 </tr>
 <tr class="even">
-<td class="out">Doctoral supervisor</td>
-<td>Mariana Losada Agudelo, Ph.D. student, Lally School of Management. Expected 2028</td>
-</tr>
-<tr class="odd">
 <td class="out">Doctoral committees</td>
 <td>Julia Amaral, Ph.D. Transportation Engineering, RPI, 2023<br>
-Milan Preet Kaur, Ph.D. Industrial and Systems Engineering, RPI, 2025</td>
+Milan Preet Kaur, Ph.D. Industrial and Systems Engineering, RPI, 2025<br>
+Mariana Losada-Agudelo, Ph.D. student, Industrial and Systems Engineering, RPI. Expected 2028</td>
+</tr>
+</tbody>
+</table>
+
+  </section>
+
+  <section class="sec" id="affiliations">
+    <h2>Affiliations</h2>
+    
+<table class="rows caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td class="out">Research centres</td>
+<td><a href="https://cepmresearch.org/" target="_blank" rel="noopener">CEPM, Center for Engineering and Precision Medicine</a>, RPI and the Icahn School of Medicine at Mount Sinai<br>
+<a href="https://www.stevens.edu/craft" target="_blank" rel="noopener">CRAFT, Center for Research toward Advancing Financial Technologies</a>, Stevens and RPI<br>
+<a href="https://heartanalytics.github.io/" target="_blank" rel="noopener">Healthcare Analytics Group</a>, University of Illinois Urbana-Champaign</td>
+</tr>
+<tr class="even">
+<td class="out">Societies</td>
+<td><a href="https://www.informs.org/" target="_blank" rel="noopener">Institute for Operations Research and the Management Sciences (INFORMS)</a><br>
+<a href="https://www.poms.org/" target="_blank" rel="noopener">Production and Operations Management Society (POMS)</a></td>
 </tr>
 </tbody>
 </table>
