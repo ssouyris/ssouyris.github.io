@@ -1,4 +1,4 @@
-# https://ssouyris.github.io/robots.txt
+# https://ssouyris.com/robots.txt
 #
 # This file governs the WHOLE ORIGIN, including every project Pages site
 # on the account, because robots.txt is read only from the origin root
@@ -14,4 +14,5 @@
 User-agent: *
 Disallow: /MGMT_4100/
 Disallow: /MGMT_6460/
+Disallow: /MGMT_6100/
 Allow: /
